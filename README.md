@@ -88,24 +88,6 @@ philosophy: "Build. Break. Learn. Repeat."
 
 ---
 
-### 📁 Featured Repositories
-
-<p align="center">
-  <a href="https://github.com/AnirudhSingh1245?tab=repositories">
-    <img src="https://github-readme-stats.shion.dev/api/pin/?username=AnirudhSingh1245&repo=Projects&theme=dark&hide_border=false" />
-  </a>
-  <a href="https://github.com/AnirudhSingh1245?tab=repositories">
-    <img src="https://github-readme-stats.shion.dev/api/pin/?username=AnirudhSingh1245&repo=Certificates&theme=dark&hide_border=false" />
-  </a>
-</p>
-
-> 📌 **Projects Repository** — showcases my hands-on development work
-> 📌 **Certificates Repository** — contains my completed courses and certifications
-
-*(If a pinned card above doesn't render, it just means the repo name differs slightly — update the `repo=` value to match your exact repository names.)*
-
----
-
 ### 📊 GitHub Stats
 
 <p align="center">
