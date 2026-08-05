@@ -91,17 +91,38 @@ philosophy: "Build. Break. Learn. Repeat."
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=AnirudhSingh1245&theme=dark&hide_border=false&include_all_commits=true&count_private=false&show_icons=true" height="165"/>
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=AnirudhSingh1245&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=AnirudhSingh1245&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=00C4CC&icon_color=00C4CC&border_radius=12" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnirudhSingh1245&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=00C4CC&border_radius=12" height="180"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=AnirudhSingh1245&theme=dark&hide_border=false" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AnirudhSingh1245&theme=radical&hide_border=true&background=0d1117&ring=00C4CC&fire=00C4CC&currStreakLabel=00C4CC&border_radius=12" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AnirudhSingh1245&theme=react-dark&hide_border=false" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AnirudhSingh1245&theme=react-dark&hide_border=true&bg_color=0d1117&color=00C4CC&line=00C4CC&point=ffffff&area=true&area_color=00C4CC&border_radius=12" width="95%"/>
 </p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=AnirudhSingh1245&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/AnirudhSingh1245">
+    <img src="https://github-readme-stats.vercel.app/api/wakatime?username=AnirudhSingh1245&theme=radical&hide_border=true&bg_color=0d1117&title_color=00C4CC&layout=compact" height="150" onerror="this.style.display='none'"/>
+  </a>
+</p>
+
+<!--
+  🔁 Contribution snake animation (optional):
+  1. Add the "snk" GitHub Action to your profile repo (platane/snk) so it generates
+     these SVGs automatically on a schedule.
+  2. Then uncomment the block below.
+
+  <p align="center">
+    <img src="https://raw.githubusercontent.com/AnirudhSingh1245/AnirudhSingh1245/output/github-contribution-grid-snake-dark.svg" />
+  </p>
+-->
 
 ---
 
@@ -116,7 +137,7 @@ philosophy: "Build. Break. Learn. Repeat."
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AnirudhSingh1245&icon=github&color=8" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=AnirudhSingh1245&icon=github&color=00C4CC&style=for-the-badge" alt="Profile views" />
 </p>
 
 <p align="center"><i>Thanks for stopping by — feel free to connect! ✨</i></p>
