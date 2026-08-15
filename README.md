@@ -94,11 +94,9 @@ philosophy: "Build. Break. Learn. Repeat."
   <img src="https://github-readme-stats.shion.dev/api?username=AnirudhSingh1245&theme=dark&hide_border=false&include_all_commits=true&count_private=false&show_icons=true" height="165"/>
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=AnirudhSingh1245&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" height="165"/>
 </p>
-
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=AnirudhSingh1245&theme=dark&hide_border=false" />
 </p>
-
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=AnirudhSingh1245&theme=react-dark&hide_border=false" />
 </p>
@@ -114,10 +112,6 @@ philosophy: "Build. Break. Learn. Repeat."
 - ⚡ Fun fact: I enjoy turning raw data into clean, readable dashboards
 
 ---
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AnirudhSingh1245&icon=github&color=8" alt="Profile views" />
-</p>
 
 <p align="center"><i>Thanks for stopping by — feel free to connect! ✨</i></p>
 
