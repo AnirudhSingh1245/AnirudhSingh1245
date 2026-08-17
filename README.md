@@ -88,40 +88,17 @@ philosophy: "Build. Break. Learn. Repeat."
 
 ---
 
-### 📊 Performance & Activity
-
+📊 GitHub Stats
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=AnirudhSingh1245&theme=tokyonight&column=7&margin-w=15&margin-h=15&no-bg=true&no-frame=true" alt="GitHub Trophies" />
+  <img src="https://github-readme-stats.shion.dev/api?username=AnirudhSingh1245&theme=dark&hide_border=false&include_all_commits=true&count_private=false&show_icons=true" height="165"/>
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=AnirudhSingh1245&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" height="165"/>
 </p>
-
-<table width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=AnirudhSingh1245&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" width="100%" />
-    </td>
-    <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnirudhSingh1245&layout=compact&theme=tokyonight&hide_border=true" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-       <img src="https://github-readme-streak-stats.herokuapp.com/?user=AnirudhSingh1245&theme=tokyonight&hide_border=true" width="100%" />
-    </td>
-    <td width="50%" align="center">
-      <img src="https://github-readme-activity-graph.vercel.app/graph?username=AnirudhSingh1245&theme=tokyonight&hide_border=true&area=true" width="100%" />
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<div align="center">
-  <details>
-    <summary><b>🐍 My Contribution Snake</b></summary>
-    <br/>
-    <img src="https://github-readme-snake.herokuapp.com/github-user-contribution-grid-snake.svg?username=AnirudhSingh1245&palette=github-dark&color_snake=%2300C4CC&color_dots=%23161b22,%230e4429,%23006d32,%2326a641,%2339d353" alt="snake" />
-  </details>
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=AnirudhSingh1245&theme=dark&hide_border=false" />
+</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AnirudhSingh1245&theme=react-dark&hide_border=false" />
+</p>
 
 ---
 
