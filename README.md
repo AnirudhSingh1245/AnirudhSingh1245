@@ -88,13 +88,15 @@ philosophy: "Build. Break. Learn. Repeat."
 
 ---
 
-📊 GitHub Stats
+### 📊 GitHub Stats
+
 <p align="center">
   <img src="https://github-readme-stats.shion.dev/api?username=AnirudhSingh1245&theme=dark&hide_border=false&include_all_commits=true&count_private=false&show_icons=true" height="165"/>
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=AnirudhSingh1245&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" height="165"/>
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=AnirudhSingh1245&theme=dark&hide_border=false" />
+  <!-- Fixed API URL below -->
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AnirudhSingh1245&theme=dark&hide_border=false" />
 </p>
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=AnirudhSingh1245&theme=react-dark&hide_border=false" />
