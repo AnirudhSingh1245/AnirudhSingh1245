@@ -26,7 +26,7 @@ role: BCA Undergraduate Student
 focus: Programming | Application Development | Continuous Learning
 currently_exploring: Web Development, Data Handling, Cloud & Automation
 philosophy: "Build. Break. Learn. Repeat."
-```
+
 🎓 Pursuing a BCA (Bachelor of Computer Applications)
 💻 Passionate about programming, problem-solving, and core CS fundamentals
 🌐 Exploring web development, data handling, and modern software technologies
@@ -107,5 +107,6 @@ Design & Tools
 🌱 Deepening my knowledge of web development and data handling
 👯 Open to collaborating on beginner-friendly and learning-focused projects
 💬 Ask me about C/C++, Java, Python, or Power BI
+```
 ⚡ Fun fact: I enjoy turning raw data into clean, readable dashboards
 <p align="center"><i>Thanks for stopping by — feel free to connect! ✨</i></p>
