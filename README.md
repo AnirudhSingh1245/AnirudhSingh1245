@@ -98,9 +98,8 @@ philosophy: "Build. Break. Learn. Repeat."
   <!-- Fixed API URL below -->
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=AnirudhSingh1245&theme=dark&hide_border=false" />
 </p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AnirudhSingh1245&theme=react-dark&hide_border=false" />
-</p>
+
+<p align="center"><!-- NEW: Profile Summary Card (Replaces the broken activity graph with a detailed activity map) --><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AnirudhSingh1245&theme=dark" width="100%" /></p>
 
 ---
 
