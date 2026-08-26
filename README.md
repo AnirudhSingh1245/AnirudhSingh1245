@@ -99,7 +99,7 @@ philosophy: "Build. Break. Learn. Repeat."
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=AnirudhSingh1245&theme=dark&hide_border=false" />
 </p>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AnirudhSingh1245&theme=react-dark&hide_border=false" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AnirudhSingh1245&theme=react-dark&area=true&hide_border=false&cache_buster=1" alt="Anirudh's Activity Graph" />
 </p>
 
 ---
