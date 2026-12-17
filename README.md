@@ -99,12 +99,12 @@
 
 ## Currently
 
-- [x] Solid foundations in C, C++, Java and Python
-- [x] First dashboards built in Power BI
-- [ ] Working with real-world datasets in Pandas and NumPy
-- [ ] Going deeper into SQL and database design
-- [ ] Shipping one automation project end to end
-- [ ] Landing a software or data internship
+-  Solid foundations in C, C++, Java and Python
+-  First dashboards built in Power BI
+-  Working with real-world datasets in Pandas and NumPy
+-  Going deeper into SQL and database design
+-  Shipping one automation project end to end
+-  Landing a software or data internship
 
 ## Contact
 
