@@ -24,7 +24,7 @@
 <p>
 <b>Focus</b> &nbsp;·&nbsp; Software development, data analysis and visualization<br/>
 <b>Working on</b> &nbsp;·&nbsp; Python, SQL and dashboard projects<br/>
-<b>Open to</b> &nbsp;·&nbsp; Internships and data-focused collaborations
+<b>Open to</b> &nbsp;·&nbsp; Internships, jobs and data-focused collaborations
 </p>
 </td>
 </tr>
@@ -113,4 +113,4 @@
   <a href="mailto:anirudhsingh272006@gmail.com"><img src="https://img.shields.io/badge/anirudhsingh272006@gmail.com-161B22?style=for-the-badge&logoColor=58A6FF&logo=gmail" alt="Email"/></a>
 </p>
 
-<p align="center"><sub>Open to internships and data-focused collaborations.</sub></p>
+<p align="center"><sub>Open to internships, jobs and data-focused collaborations.</sub></p>
