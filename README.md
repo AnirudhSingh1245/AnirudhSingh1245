@@ -94,9 +94,8 @@
 </p>
 
 <p align="center">
-  <img src="https://quickchart.io/chart/render/zf-eb870b29-bdfa-46a6-9ccd-8a369c0cf212" width="100%" alt="Monthly contribution graph"/>
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AnirudhSingh1245&bg_color=0D1117&color=E6EDF3&line=58A6FF&point=E6EDF3&area=true&area_color=58A6FF&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity graph"/>
 </p>
-
 ## Currently
 
 -  Solid foundations in C, C++, Java and Python
